@@ -18,6 +18,7 @@
         <module>user-service</module>
         <module>notification-service</module>
         <module>shared-contract</module>
+        <module>balance-service</module>
     </modules>
 
     <properties>
@@ -27,6 +28,11 @@
 
     <dependencyManagement>
         <dependencies>
+            <dependency>
+                <groupId>org.axonframework</groupId>
+                <artifactId>axon-spring-boot-starter</artifactId>
+                <version>4.9.1</version>
+            </dependency>
             <!-- общие модули -->
             <dependency>
                 <groupId>com.misis</groupId>
