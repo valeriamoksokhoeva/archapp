@@ -34,7 +34,11 @@
                 <version>${app.version}</version>
             </dependency>
             <!-- конец общих модулей -->
-
+            <dependency>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-starter-amqp</artifactId>
+                <version>3.4.2</version>
+            </dependency>
             <!-- MapStruct для маппинга Entity -> DTO -->
             <dependency>
                 <groupId>org.mapstruct</groupId>
